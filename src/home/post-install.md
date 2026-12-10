@@ -29,13 +29,13 @@ cfg secret reveal -f
 
 ## Herdr pager (phone notifications)
 
-Herdr's `pager` mod reads its ntfy settings from `~/.local/.config/herdr-app/pager.local.json`. It is not in dotfiles. `~/.local` is the only thing you move to a new machine, so restoring `~/.local` is enough. On a machine without it, create the file (mode `0600`):
+Herdr's `pager` mod, `~/.claude/hooks/notify.py` and sysup sign in to ntfy with one file, `~/.local/secrets/ntfy-credentials`. It is not in dotfiles. `~/.local` is the only thing you move to a new machine, so restoring `~/.local` is enough. On a machine without it, create the file (mode `0600`) with one line:
 
-```json
-{"url": "https://<ntfy-host>", "topic": "<topic>", "credentials": "<user>:<password>"}
+```text
+<user>:<password>
 ```
 
-`credentials` may be `""` if the server allows anonymous publishing. `NTFY_URL` and `NTFY_TOPIC` environment variables override `url` and `topic`. Without the file, phone delivery fails; desktop notifications still work.
+The file may be empty if the server allows anonymous publishing. The server and topic are set in the code and in `buvis-sysup.yaml`; `NTFY_URL` and `NTFY_TOPIC` environment variables override them. Without the file, phone delivery fails; desktop notifications still work.
 
 ## WSL only
 
