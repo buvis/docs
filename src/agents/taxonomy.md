@@ -58,6 +58,11 @@ not a stack in which every domain must be deployed.
 | **Leg** | One agent session within a Flight. A long Flight is flown in many Legs. |
 | **Crew change** | A handoff between Legs: a fresh session continues from the Flight's state, not from the last session's memory. |
 
+An **Itinerary** (planned) is the ordered steps of one Git worktree, kept in
+its worktree plan. A step is one Flight, one plain session, or a stop for the
+person. OVCAQ follows it in that order. It is not a Flight Plan, and a plain
+session belongs to no Flight, so it is not a Leg.
+
 Work spanning Projects uses a Flight for each Project. A Flight Plan may list
 other Flights as prerequisites; OVCAQ schedules the Flight after they complete.
 For example, matching API changes in OVCAQ and Tower use two Flights.
