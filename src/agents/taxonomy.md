@@ -138,6 +138,7 @@ session ends.
 | Squawk triage and Clearances across Flights | OVCAQ |
 | Instruments, keyboard and touch input, view preferences | Tower |
 | Toolsets, Ponks, Seats, and Seat isolation | The Environment Provider; Koolna for Kubernetes |
+| Git worktrees for parallel or planned work | OVCAQ when managed; the Supervisor when standalone |
 | Authoritative project memory and its revision history | Version-controlled files in the Project's repository |
 | Cross-project memory indexing and recall | Engram |
 | Project identity and source code | the Project's own repository |
